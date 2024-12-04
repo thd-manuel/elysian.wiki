@@ -1,6 +1,9 @@
 Website Vorschläge:
+
 https://heller-restaurant.de/ -> Impressum
+
 https://kook36.de/ -> Navigationsleiste; first scroll-down (Kompromiss aus Vorstellung und Bildern); Reservierungsformular (JS)
+
 https://daslenis.de/ -> Speisekarte
 https://www.edleins.de/ -> Landingpage erster View (Gif Videos kombiniert mit Slideshow?, mit Verlauf auf weiteren Inhalt)
 https://ellas-eging.de/ -> Footer (Öffnungszeiten etc; Links zu Maps, Insta, ... ; Impressum)
